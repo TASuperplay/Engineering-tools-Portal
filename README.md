@@ -1,4 +1,4 @@
-# PWA Tools Portal v4.0.0
+# PWA Tools Portal v4.1.0
 
 ## tools.json手動置換をスキップする方式
 ツール一覧をURLの #tools=... 部分にも保存します。ツール追加・編集時に現在のURLが自動更新されます。
@@ -13,3 +13,6 @@
 GitHub Pagesは静的ホスティングなので、ブラウザからGitHubリポジトリのファイルを認証なしに書き換えることはできません。本版はサーバー書き込みを不要にするため、設定を共有URLへ埋め込む方式です。URLの #fragment は通常HTTPリクエストとしてサーバーへ送信されません。
 
 ツール数が非常に増えるとURLが長くなるため、その段階ではGitHub API + Personal Access Token、GitHub Actions、またはFirebase/Supabase等のバックエンド方式への移行を推奨します。
+
+## v4.1.0 削除同期の修正
+共有URLに `#tools=` がある場合、その内容を完全なスナップショットとして扱います。従来のように tools.json の初期項目とマージしないため、削除済みツールが再び復活しません。追加・編集・削除のすべてが同じ共有URLへ反映されます。

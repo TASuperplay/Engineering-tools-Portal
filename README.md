@@ -1,4 +1,4 @@
-# Engineering PWA Portal v2.0.0
+# Engineering PWA Portal v2.1.0
 GitHub Pagesへそのまま配置できる静的PWAです。
 
 ## 公開手順
@@ -15,3 +15,6 @@ GitHub Pagesへそのまま配置できる静的PWAです。
 
 ## 更新時の注意
 `sw.js`のキャッシュ名を変更すると旧キャッシュを確実に更新できます。例: pwa-portal-v2.0.1。
+
+## 自動更新
+ツールを追加・編集・削除するとカード一覧へ即時反映し、localStorageへ自動保存します。同一オリジンを別タブで開いている場合もstorageイベントで追従します。

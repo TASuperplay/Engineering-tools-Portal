@@ -1,0 +1,5 @@
+[
+ {"id":"co2-ch4","name":"CO₂/CH₄ 膜分離計算","category":"膜分離計算","description":"CO₂/CH₄膜分離のマテリアルバランス・膜性能評価。","version":"Published","url":"https://tasuperplay.github.io/CO2-CH4-membrane-calculator/"},
+ {"id":"membrane-area","name":"中空糸膜 面積計算機","category":"膜・モジュール設計","description":"容器内径、充填率、有効長から中空糸本数、膜面積、総膜長さを計算。","version":"v1.1.0","url":""},
+ {"id":"unit-converter","name":"流量・単位換算","category":"ユーティリティ","description":"NmL/min、Nm³/h、kmol/h、MMSCFDなどを相互換算。","version":"PWA","url":""}
+]
